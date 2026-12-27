@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "raw_text": "lat pulldown 60kg 12 10 8, pushdowns 25kg 3x12",
+  "exercises": [
+    {
+      "name": "lat pulldown",
+      "sets": [
+        { "weight_kg": 60, "reps": 12 },
+        { "weight_kg": 60, "reps": 10 },
+        { "weight_kg": 60, "reps": 8 }
+      ]
+    },
+    {
+      "name": "pushdowns",
+      "sets": [
+        { "weight_kg": 25, "reps": 12 },
+        { "weight_kg": 25, "reps": 12 },
+        { "weight_kg": 25, "reps": 12 }
+      ]
+    }
+  ]
+}
